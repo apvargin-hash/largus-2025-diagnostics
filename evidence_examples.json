@@ -1,0 +1,185 @@
+{
+  "status": "published observations; limited to tested module and vehicle",
+  "examples": [
+    {
+      "request": "220172",
+      "rx": "765",
+      "raw": "220172\r765 04 62 01 72 00 \r\r>",
+      "data": "00",
+      "provenance": "observed vehicle response; timestamps and original file identifiers omitted"
+    },
+    {
+      "request": "220172",
+      "rx": "765",
+      "raw": "220172\r765 04 62 01 72 01 \r\r>",
+      "data": "01",
+      "provenance": "observed vehicle response; timestamps and original file identifiers omitted"
+    },
+    {
+      "request": "220173",
+      "rx": "765",
+      "raw": "220173\r765 04 62 01 73 00 \r\r>",
+      "data": "00",
+      "provenance": "observed vehicle response; timestamps and original file identifiers omitted"
+    },
+    {
+      "request": "220173",
+      "rx": "765",
+      "raw": "220173\r765 04 62 01 73 01 \r\r>",
+      "data": "01",
+      "provenance": "observed vehicle response; timestamps and original file identifiers omitted"
+    },
+    {
+      "request": "220176",
+      "rx": "765",
+      "raw": "220176\r765 04 62 01 76 00 \r\r>",
+      "data": "00",
+      "provenance": "observed vehicle response; timestamps and original file identifiers omitted"
+    },
+    {
+      "request": "220176",
+      "rx": "765",
+      "raw": "220176\r765 04 62 01 76 01 \r\r>",
+      "data": "01",
+      "provenance": "observed vehicle response; timestamps and original file identifiers omitted"
+    },
+    {
+      "request": "220177",
+      "rx": "765",
+      "raw": "220177\r765 04 62 01 77 00 \r\r>",
+      "data": "00",
+      "provenance": "observed vehicle response; timestamps and original file identifiers omitted"
+    },
+    {
+      "request": "220177",
+      "rx": "765",
+      "raw": "220177\r765 04 62 01 77 01 \r\r>",
+      "data": "01",
+      "provenance": "observed vehicle response; timestamps and original file identifiers omitted"
+    },
+    {
+      "request": "22015A",
+      "rx": "765",
+      "raw": "22015A\r765 04 62 01 5A 00 \r\r>",
+      "data": "00",
+      "provenance": "observed vehicle response; timestamps and original file identifiers omitted"
+    },
+    {
+      "request": "22015A",
+      "rx": "765",
+      "raw": "22015A\r765 04 62 01 5A 01 \r\r>",
+      "data": "01",
+      "provenance": "observed vehicle response; timestamps and original file identifiers omitted"
+    },
+    {
+      "request": "22015B",
+      "rx": "765",
+      "raw": "22015B\r765 04 62 01 5B 00 \r\r>",
+      "data": "00",
+      "provenance": "observed vehicle response; timestamps and original file identifiers omitted"
+    },
+    {
+      "request": "22015B",
+      "rx": "765",
+      "raw": "22015B\r765 04 62 01 5B 01 \r\r>",
+      "data": "01",
+      "provenance": "observed vehicle response; timestamps and original file identifiers omitted"
+    },
+    {
+      "request": "22015D",
+      "rx": "765",
+      "raw": "22015D\r765 04 62 01 5D 00 \r\r>",
+      "data": "00",
+      "provenance": "observed vehicle response; timestamps and original file identifiers omitted"
+    },
+    {
+      "request": "22015D",
+      "rx": "765",
+      "raw": "22015D\r765 04 62 01 5D 01 \r\r>",
+      "data": "01",
+      "provenance": "observed vehicle response; timestamps and original file identifiers omitted"
+    },
+    {
+      "request": "22015E",
+      "rx": "765",
+      "raw": "22015E\r765 04 62 01 5E 00 \r\r>",
+      "data": "00",
+      "provenance": "observed vehicle response; timestamps and original file identifiers omitted"
+    },
+    {
+      "request": "22015E",
+      "rx": "765",
+      "raw": "22015E\r765 04 62 01 5E 01 \r\r>",
+      "data": "01",
+      "provenance": "observed vehicle response; timestamps and original file identifiers omitted"
+    },
+    {
+      "request": "220162",
+      "rx": "765",
+      "raw": "220162\r765 04 62 01 62 00 \r\r>",
+      "data": "00",
+      "provenance": "observed vehicle response; timestamps and original file identifiers omitted"
+    },
+    {
+      "request": "220162",
+      "rx": "765",
+      "raw": "220162\r765 04 62 01 62 01 \r\r>",
+      "data": "01",
+      "provenance": "observed vehicle response; timestamps and original file identifiers omitted"
+    },
+    {
+      "request": "220161",
+      "rx": "765",
+      "raw": "220161\r765 04 62 01 61 00 \r\r>",
+      "data": "00",
+      "provenance": "observed vehicle response; timestamps and original file identifiers omitted"
+    },
+    {
+      "request": "220161",
+      "rx": "765",
+      "raw": "220161\r765 04 62 01 61 01 \r\r>",
+      "data": "01",
+      "provenance": "observed vehicle response; timestamps and original file identifiers omitted"
+    },
+    {
+      "request": "220154",
+      "rx": "765",
+      "raw": "220154\r765 04 62 01 54 00 \r\r>",
+      "data": "00",
+      "provenance": "observed vehicle response; timestamps and original file identifiers omitted"
+    },
+    {
+      "request": "220154",
+      "rx": "765",
+      "raw": "220154\r765 04 62 01 54 01 \r\r>",
+      "data": "01",
+      "provenance": "observed vehicle response; timestamps and original file identifiers omitted"
+    },
+    {
+      "request": "220155",
+      "rx": "765",
+      "raw": "220155\r765 04 62 01 55 00 \r\r>",
+      "data": "00",
+      "provenance": "observed vehicle response; timestamps and original file identifiers omitted"
+    },
+    {
+      "request": "220155",
+      "rx": "765",
+      "raw": "220155\r765 04 62 01 55 01 \r\r>",
+      "data": "01",
+      "provenance": "observed vehicle response; timestamps and original file identifiers omitted"
+    }
+  ],
+  "cluster_unknown": {
+    "part_number": "8450093283",
+    "software": "SW020",
+    "software_version": "VER20240529_r1_020",
+    "tx": "743",
+    "rx": "763",
+    "request": "220161",
+    "raw": "763 05 62 01 61 14 D4",
+    "payload_hex": "14D4",
+    "interpretation": null,
+    "fuel_relation_confirmed": false
+  }
+}
